@@ -303,31 +303,31 @@
  "robustness": [
   {
    "degradation": "clean",
-   "MobileNetV2": 0.9906344702080072,
+   "MobileNetV2": 0.9889618745015756,
    "with pre-processing": 0.9075852660000564,
    "without pre-processing": 0.9099951108539648
   },
   {
    "degradation": "gaussian_noise",
-   "MobileNetV2": 0.7616019269163007,
+   "MobileNetV2": 0.7481209871478477,
    "with pre-processing": 0.8378548302909519,
    "without pre-processing": 0.0340545694435854
   },
   {
    "degradation": "gaussian_blur",
-   "MobileNetV2": 0.8618708489116443,
+   "MobileNetV2": 0.796916889492567,
    "with pre-processing": 0.4633151299410928,
    "without pre-processing": 0.0512186265486331
   },
   {
    "degradation": "low_light",
-   "MobileNetV2": 0.954358166732741,
+   "MobileNetV2": 0.944554861241543,
    "with pre-processing": 0.0989051486587899,
    "without pre-processing": 0.0749294466327358
   },
   {
    "degradation": "uneven_illumination",
-   "MobileNetV2": 0.9883200991518264,
+   "MobileNetV2": 0.986611490587612,
    "with pre-processing": 0.5615655238289469,
    "without pre-processing": 0.5216710845507238
   }
@@ -359,19 +359,19 @@
   },
   {
    "Model": "MobileNetV2 (fine-tuned)",
-   "Accuracy": 0.9905044510385757,
-   "Precision (macro)": 0.990953237149676,
-   "Recall (macro)": 0.990643274853801,
-   "F1 (macro)": 0.9906344702080072,
-   "ROC-AUC (macro OvR)": 0.9999425902153756
+   "Accuracy": 0.9887240356083086,
+   "Precision (macro)": 0.9895180504352252,
+   "Recall (macro)": 0.9888888888888888,
+   "F1 (macro)": 0.9889618745015756,
+   "ROC-AUC (macro OvR)": 0.999930109827414
   }
  ],
  "cnn": {
   "epochs": 8,
-  "best_epoch": 6,
-  "best_val_f1": 0.9923863199996944,
-  "minutes": 54.518695664405826,
-  "latency_ms_per_image_1thread": 15.281696319580078,
+  "best_epoch": 5,
+  "best_val_f1": 0.9906405291032011,
+  "minutes": 55.883316830794016,
+  "latency_ms_per_image_1thread": 14.660325050354004,
   "checkpoint_mb": 9.331339,
   "parameters": 2272550
  }

@@ -1,5 +1,5 @@
 {
- "latency_ms_per_image_1thread": 15.281696319580078,
+ "latency_ms_per_image_1thread": 14.660325050354004,
  "checkpoint_mb": 9.331339,
  "parameters": 2272550
 }

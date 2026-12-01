@@ -24,7 +24,7 @@ College of Computer Science & IT, Imam Abdulrahman Bin Faisal University
 | Images used | **11,227** (train 7,858 · val 1,684 · test 1,685) |
 | Leaf segmentation | **IoU 0.920**, Dice 0.949 vs. 555 reference masks |
 | Classical DIP pipeline (SVM) | **90.74%** accuracy · macro-F1 90.76% |
-| MobileNetV2 (fine-tuned) | **99.05%** accuracy · macro-F1 99.06% |
+| MobileNetV2 (fine-tuned) | **98.87%** accuracy · macro-F1 98.90% |
 | Pre-processing under noise | classical macro-F1 3.41% → **83.79%** |
 
 ![Segmentation pipeline](results/figures/fig_segmentation_pipeline.png)
@@ -90,7 +90,7 @@ Project_Safe_Gardens/
 | SVM – Colour+Texture+Shape | 90.74 | 91.04 | 90.69 | 90.76 | 0.995 |
 | Random Forest – Colour+Texture+Shape | 86.47 | 86.58 | 86.36 | 86.25 | 0.995 |
 | SVM – HOG only | 69.85 | 70.34 | 69.87 | 69.77 | 0.968 |
-| MobileNetV2 (fine-tuned) | 99.05 | 99.10 | 99.06 | 99.06 | 1.000 |
+| MobileNetV2 (fine-tuned) | 98.87 | 98.95 | 98.89 | 98.90 | 1.000 |
 
 ### Ablation (SVM, Colour+Texture+Shape)
 
@@ -106,11 +106,11 @@ Project_Safe_Gardens/
 
 | Condition | Classical, no pre-processing | Classical + pre-processing | MobileNetV2 |
 |---|---|---|---|
-| Clean | 91.00 | 90.76 | 99.06 |
-| Gaussian noise (σ=20) | 3.41 | 83.79 | 76.16 |
-| Gaussian blur (7×7) | 5.12 | 46.33 | 86.19 |
-| Low light (γ=2.2) | 7.49 | 9.89 | 95.44 |
-| Uneven illumination | 52.17 | 56.16 | 98.83 |
+| Clean | 91.00 | 90.76 | 98.90 |
+| Gaussian noise (σ=20) | 3.41 | 83.79 | 74.81 |
+| Gaussian blur (7×7) | 5.12 | 46.33 | 79.69 |
+| Low light (γ=2.2) | 7.49 | 9.89 | 94.46 |
+| Uneven illumination | 52.17 | 56.16 | 98.66 |
 
 ![Robustness](results/figures/fig_robustness.png)
 
