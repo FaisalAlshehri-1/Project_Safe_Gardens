@@ -126,7 +126,7 @@ Run all cells. The first run needs the data: set `DOWNLOAD_DATA = True` in the s
 ## Dataset
 
 PlantVillage – D. P. Hughes and M. Salathé, *An open access repository of images on plant health to enable the development of mobile disease diagnostics*, arXiv:1511.08060, 2015.
-Mirror used: https://github.com/spMohanty/PlantVillage-Dataset · also https://data.mendeley.com/datasets/tywbtsjrjv/1 and https://www.kaggle.com/datasets/emmarex/plantdisease · accessed 17 Oct 2026.
+Dataset link: https://github.com/spMohanty/PlantVillage-Dataset (folder `raw/color`) · paper: https://arxiv.org/abs/1511.08060 · accessed 17 Oct 2026. The exact images used and their split are listed in `results/tables/data_split.csv`.
 
 ## Acknowledgements
 
