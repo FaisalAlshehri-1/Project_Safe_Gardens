@@ -8,9 +8,9 @@ College of Computer Science & IT, Imam Abdulrahman Bin Faisal University
 | No. | Team member | Student ID | Role |
 |---|---|---|---|
 | 1 | Nawaf Rabee Shahbal (**Team Leader**) | 2240009025 | Team leader |
-| 2 | Abbas Abdulaziz Al Thunayan | 2240004112 | Pre-processing |
-| 3 | Mohammed Nasser Al-Marhoon | 2240005893 | Colour segmentation |
-| 4 | Faisal Abdullah Alshehri | 2240001737 | Morphology & features |
+| 2 | Abbas Abdulaziz Al Thunayan | 2240004112 | Segmentation |
+| 3 | Mohammed Nasser Al-Marhoon | 2240005893 | Morphology & features |
+| 4 | Faisal Abdullah Alshehri | 2240001737 | Data pre-processing |
 | 5 | Saad Abdulaziz Alshehri | 2240006495 | Machine learning & CNN |
 | 6 | Mohammed Sameer Alajlan | 2240002025 | Evaluation |
 
